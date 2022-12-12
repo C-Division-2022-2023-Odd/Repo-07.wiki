@@ -1,0 +1,2 @@
+|Sl.No|List of Electronic components|List of Mechanical Components|Working Principle|Function|Team Member Name|Link|
+|-----|-----------------------------|-----------------------------|-----------------|--------|----------------|----|
