@@ -1,2 +1,3 @@
 |Sl.No|List of Electronic components|List of Mechanical Components|Working Principle|Function|Team Member Name|Link|
 |-----|-----------------------------|-----------------------------|-----------------|--------|----------------|----|
+|1|Arduino Uno,Solar Panels,Mic Module,Speaker Module,Regulator Circuitry,Switches,LED’s,PCB Board,Resistors,Capacitors,Transistors,Cables and Connectors|DC motor,Gears,Linkages and Arms,Pole and Mounts,Base Frame|
