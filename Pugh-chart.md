@@ -10,6 +10,8 @@ _Assign Weights to Objectives._
 
 |Design 1|Design 2|Design 3|Design 4|
 |--------|--------|--------|--------|
+|![Screenshot (14)](https://user-images.githubusercontent.com/119603346/208950041-4b6f5984-01f7-4c6e-8d96-e54f10658fcf.png)|
+
 
 
 _Pugh chart for 4 alternative designs_
