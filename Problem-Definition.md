@@ -12,3 +12,10 @@
 |10|should work in day & night ?|Yes||*|
 |11|Does it has 360 degree camera?|Yes|*||
 |12|Is it resistent to bad wheather?|Yes|*||
+
+|Sl.No.|Objctives|
+|------|---------|
+|1|It should produce sound|
+|2|It should have torch|
+|3|It should have camera|
+4
