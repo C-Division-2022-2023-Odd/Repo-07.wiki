@@ -31,3 +31,9 @@ _Pugh chart for 4 alternative designs_
 |Score(+)||0|+21|+12|+7|
 |Score(-)||0|-3|-3|-8|
 |Total||0|+18|+9|-1|
+
+
+
+
+
+ 
