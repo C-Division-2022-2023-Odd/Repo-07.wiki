@@ -17,11 +17,11 @@ _Assign Weights to Objectives._
 _Pugh chart for 4 alternative designs_
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|5||datum|||
-|Ease of use|4||datum|||
-|Portability|1||datum|||
-|Use of standard parts|3||datum|||
-|Cost|2||datum|||
-|Score(+)||||||
-|Score(-)||||||
-|Total||||||
+|Safety|5|Datum|++|||
+|Ease of use|4|Datum|++|||
+|Portability|1|Datum|-|||
+|Use of standard parts|3|Datum|+|||
+|Cost|2|Datum|-|||
+|Score(+)||0|21|||
+|Score(-)||0|-3|||
+|Total||0|+18|||
