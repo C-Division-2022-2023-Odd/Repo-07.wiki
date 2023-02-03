@@ -2,6 +2,6 @@
 |-|-----------|-------------|-------------|--------------|
 |Part|Base|Head|Arms|Gears|
 |Team member|Jnyaneshwar|Harsha|Shoaib|Darshan|
-|3D modelling||![Screenshot (38)](https://user-images.githubusercontent.com/119603346/215411837-15eb95dc-d131-499f-94d9-c6de98b79871.png)|
+|3D modelling|![Screenshot (43)](https://user-images.githubusercontent.com/119603346/216515971-eef9b75e-ecb2-4ace-b2e0-f5d6ca102395.png)|![image](https://user-images.githubusercontent.com/119603346/216516280-2503e11f-3195-4a50-a0a2-d234a8cfede5.png)|![Screenshot (42)](https://user-images.githubusercontent.com/119603346/216515890-fafc03e8-95fa-49b9-aa00-a27ea82cf56a.png)|
 |Flowchart||![Screenshot (41)](https://user-images.githubusercontent.com/119603346/216514039-d6814cd1-7299-4bec-9288-9ffe66337b54.png)|
 |Circuit diagram||![Screenshot (39)](https://user-images.githubusercontent.com/119603346/215412144-a56ed36b-5011-4cb8-b417-9f427ca95df3.png)|
